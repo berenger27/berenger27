@@ -8,17 +8,37 @@ Je conçois et mets en ligne des produits web pour l'Afrique, de l'idée au dép
 
 - **[UBINI](https://ubini.click)** — concours à votes payants et gratuits, billetterie QR et affiches « J'y serai » pour l'Afrique.
 - **[JOLLIVUE](https://jollivue.link)** — projet en ligne : https://jollivue.link
-- **[Jollistore](https://jollistore.site)** — projet en ligne : https://jollistore.site
+- **[Jollistore.site](https://jollistore.site)** — projet en ligne : https://jollistore.site
 - **[The Real AI Coach](https://the-realaicoach.com)** — https://the-realaicoach.com — ses débuts
 
-## Domaines
+## Langues et technologies
 
-- Développement web full-stack
+Technologies qui interviennent sur UBINI et ses jeux :
+
+- JavaScript, HTML5, CSS3
+- SQL (PostgreSQL/Supabase)
+- Node.js
+- Cloudflare Pages/Workers
+- R2
+- API REST
+- Webhooks
+- QR codes
+- PWA
+
+## Services
+
+- Sites web
 - Vidéo
+- Motion design
 - Graphisme
 
-## Liens
+## Ce que je cherche
 
+Je suis ouvert aux missions remote et aux collaborations.
+
+## Contact
+
+- E-mail pro : [contact@ubini.click](mailto:contact@ubini.click)
 - UBINI : https://ubini.click
 - JOLLIVUE : https://jollivue.link
-- Jollistore : https://jollistore.site
+- Jollistore.site : https://jollistore.site
