@@ -1,16 +1,23 @@
-## Hi there 👋
+# Bérenger ZOCLI
 
-<!--
-**berenger27/berenger27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Développeur full-stack, vidéaste et graphiste — Bénin**
 
-Here are some ideas to get you started:
+Je conçois et mets en ligne des produits web pour l'Afrique, de l'idée au déploiement : développement, vidéo et graphisme.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projets en ligne
+
+- **[UBINI](https://ubini.click)** — concours à votes payants et gratuits, billetterie QR et affiches « J'y serai » pour l'Afrique.
+- **[JOLLIVUE](https://jollivue.link)** — projet en ligne : https://jollivue.link
+- **[Jollistore](https://jollistore.site)** — projet en ligne : https://jollistore.site
+
+## Domaines
+
+- Développement web full-stack
+- Vidéo
+- Graphisme
+
+## Liens
+
+- UBINI : https://ubini.click
+- JOLLIVUE : https://jollivue.link
+- Jollistore : https://jollistore.site
