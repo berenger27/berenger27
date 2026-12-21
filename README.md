@@ -14,8 +14,9 @@ Along the way, I extract the building blocks that prove useful and publish them 
 | [jyserai-kit](https://github.com/berenger27/jyserai-kit) | "I'll be there" event-poster kit: guests drop their photo into your poster design, zoom and drag it, download the final PNG. 100% in the browser, no photo ever leaves the device. | `npm install jyserai-kit` |
 | [saspay-js](https://github.com/berenger27/saspay-js) | Unofficial JavaScript/TypeScript SDK for SasPay, the Mobile Money aggregator: payments, checkout, payouts, signed webhooks. | `npm install saspay-js` |
 | [ubini-embed](https://github.com/berenger27/ubini-embed) | One line of code puts a "Vote" / "Get tickets" button on any organizer's website, French and English, custom HEX color, powered by UBINI.CLICK. | `npm install ubini-embed` |
+| [qr-ticket-kit](https://github.com/berenger27/qr-ticket-kit) | QR ticket scanner for event gates, in the browser: camera, one-shot scan, frozen frame, one full second, then a full-screen verdict — valid, invalid or already used — with sounds and vibration. French and English. | `npm install qr-ticket-kit` |
 
-All four are also on npm under [berenger27](https://www.npmjs.com/~berenger27).
+All five are also on npm under [berenger27](https://www.npmjs.com/~berenger27).
 
 ## Currently
 
